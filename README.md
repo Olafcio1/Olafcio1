@@ -16,3 +16,5 @@ My website is available at https://olafcio1.github.io.
 
 > *«Where AI is used, I reinvent the wheel.»*<br/>
 > ~ Me
+
+I like the russian quoting characters a lot, they seem fancy to me

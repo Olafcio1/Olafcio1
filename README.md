@@ -16,8 +16,3 @@ My website is available at https://olafcio1.github.io.
 
 > *«Where AI is used, I reinvent the wheel.»*<br/>
 > ~ Me
-
-genuinely fuck microsoft id genuinely like to get the fuck out of GH but<br/>
-there is literally nothing better than github like codeberg doesnt have private<br/>
-projects so what ok theres gitlab but it seems sketchy if you have experience<br/>
-with gitlab then lmk if i should switch there.

@@ -17,4 +17,6 @@ My website is available at https://olafcio1.github.io.
 > *«Where AI is used, I reinvent the wheel.»*<br/>
 > ~ Me
 
-Intellij and gradle are retarded. Prove me wrong
+Intellij and gradle are retarded. Prove me wrong<br/>
+Literally the retards behind intellij are ignoring decade old issues and doing nothing about them.<br/>
+And gradle is just super slow.

@@ -16,3 +16,5 @@ My website is available at https://olafcio1.github.io.
 
 > *«Where AI is used, I reinvent the wheel.»*<br/>
 > ~ Me
+
+Intellij and gradle are retarded. Prove me wrong

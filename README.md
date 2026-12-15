@@ -18,5 +18,7 @@ My website is available at https://olafcio1.github.io.
 > ~ Me
 
 Intellij and gradle are retarded. Prove me wrong<br/>
-Literally the retards behind intellij are ignoring decade old issues and doing nothing about them.<br/>
-And gradle is just super slow.
+Literally the retards behind intellij are ignoring
+[decade old issues](https://youtrack.jetbrains.com/issue/IJPL-84999/Provide-a-way-for-the-local-history-to-survive-VFS-crash-and-Invalidate-Caches-and-reinstallations)
+and doing nothing about them.<br/>
+And both gradle and idea is just super slow.

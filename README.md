@@ -17,8 +17,5 @@ My website is available at https://olafcio1.github.io.
 > *«Where AI is used, I reinvent the wheel.»*<br/>
 > ~ Me
 
-Intellij and gradle are retarded. Prove me wrong<br/>
-Literally the retards behind intellij are ignoring
+Jetbrains when will you fix
 [decade old issues](https://youtrack.jetbrains.com/issue/IJPL-84999/Provide-a-way-for-the-local-history-to-survive-VFS-crash-and-Invalidate-Caches-and-reinstallations)
-and doing nothing about them.<br/>
-And both gradle and idea is just super slow.

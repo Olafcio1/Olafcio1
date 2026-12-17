@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @Olafcio1
-- ☕ Currently Java-ing
+- ☕ Fav languages: Java, Python
 - 🎮 Playing Minecraft
 
 I use very many programming languages, but right now I'm keen on things related to Minecraft JE.<br/>
